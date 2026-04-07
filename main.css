@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 1240px;
+    margin: 0 auto;
+    padding: 33px 110px;
+}
+
+.nav__wrapper {
+    background-color: white;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.lists {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    color: black;
+}
+
+.nav__cart {
+    background: #00000000;
+    border: none;
+}   
+
+.nav__buttons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav__btn {
+    padding: 17px 24px;
+    background-color: rgba(0, 117, 255, 1);
+    color: white;
+    border-radius: 14px;
+    border: none;
+}
+
+
+.hero__name {
+    margin-top: 40px;
+}
+
+.hero__data {
+    margin-top: 20px;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+
+.hero {
+    background-color: white;
+}
+
+.hero__wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.hero__img {
+    width: 550px;
+    padding-bottom: 30px;
+}
+
+.hero__call {
+    background: white;
+    border: 1px solid rgba(220, 221, 235, 1);
+    padding: 18.12px;
+    border-radius: 50px;
+}
+
+.hero__cantact {
+    display: flex;
+    align-items: center;
+    
+}
+
+.hero__numbers {
+    display: flex;
+    align-items: center;
+}
+.hero__btn{
+      background: #00000000;
+    border: none;
+       padding: 17px 24px;
+    background-color: rgba(0, 117, 255, 1);
+    color: white;
+    border-radius: 14px;
+    border: none;   
+
+}
+.work__wrapper{
+    
+}
